@@ -1,0 +1,51 @@
+public class coba1 {
+    public static double luasPersegiPanjang(double panjang, double lebar) {
+        return panjang * lebar;
+    }
+
+    public static double kelilingPersegiPanjang(double panjang, double lebar) {
+        return 2 * (panjang + lebar);
+    }
+
+    public static boolean isPrima(int n) {
+        if (n < 2) {
+            return false;
+        }
+        for (int i = 2; i <= n / i; i++) {
+            if (n % i == 0) {
+                return false;
+            }
+        }
+        return true;
+    }
+
+
+
+    public static double celsiusKeFahrenheit(double celsius) {
+        return (celsius * 9 / 5) + 32;
+    }
+
+    public static double celsiusKeKelvin(double celsius) {
+        return celsius + 273.15;
+    }
+
+    public static double celsiusKeReamur(double celsius) {
+        return celsius * 4 / 5;
+    }
+ public static void main(String[] args) {
+        // Luas dan keliling persegi panjang
+        double panjang = 8;
+        double lebar = 5;
+        System.out.println("Luas: " + luasPersegiPanjang(panjang, lebar));
+        System.out.println("Keliling: " + kelilingPersegiPanjang(panjang, lebar));
+
+    
+
+        // Konversi suhu
+        double celsius = 25;
+        System.out.println(celsius + " C = " + celsiusKeFahrenheit(celsius) + " F");
+        System.out.println(celsius + " C = " + celsiusKeKelvin(celsius) + " K");
+        System.out.println(celsius + " C = " + celsiusKeReamur(celsius) + " Re");
+    
+}
+}
